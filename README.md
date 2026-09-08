@@ -2,6 +2,8 @@
 
 I'm a senior **Computer Science** major at UCSD with a double minor in **Mathematics** and **Cognitive Science**.
 
+Most of my work recently has been in private repositories and GitLab for my last internship!
+
 ## Languages & Tools (Tech Stack)
 
 - **Languages:** Python, TypeScript, JavaScript, Java, C++, C, SQL, HTML/CSS
