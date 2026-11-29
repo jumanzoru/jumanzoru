@@ -1,4 +1,4 @@
-<h2>Hi, I'm Jeff 👋</h2> 
+# Hi, I'm Jeff 👋
 
 I'm a Software Engineer studying Computer Science at **UC San Diego**. I build AI-powered web apps and backend services, and I’m interested in how engineers find performance bottlenecks and design systems that stay reliable under heavy traffic
 
