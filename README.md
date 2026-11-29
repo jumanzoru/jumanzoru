@@ -12,8 +12,7 @@ I'm a Software Engineer studying Computer Science at **UC San Diego**. I build A
 
 ## 💻 Skills & Tech
 
-**Languages:** · Python · TypeScript · Java · C++ · JavaScript · SQL · Go · C · HTML · CSS  
-**Frontend:** · React · Next.js · Tailwind CSS  
-**Backend & Databases:** · Node.js · FastAPI · Flask · PostgreSQL · MongoDB · Prisma · Supabase  
-**Developer Tools:** · Git · Docker · GitHub Actions (CI/CD) · GCP · Vercel · Jupyter · VS Code  
-**Concepts:** · Full-Stack Development · Distributed Systems · Performance Optimization · Machine Learning · Information Retrieval
+**Languages:** Python · TypeScript · Java · C++ · JavaScript · SQL · Go · C · HTML · CSS  
+**Frontend:** React · Next.js · Tailwind CSS  
+**Backend & Databases:** Node.js · FastAPI · Flask · PostgreSQL · MongoDB · Prisma · Supabase  
+**Developer Tools:** Git · Docker · GitHub Actions (CI/CD) · GCP · Vercel · Jupyter · VS Code  
