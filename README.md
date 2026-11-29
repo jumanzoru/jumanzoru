@@ -2,7 +2,7 @@
 
 I'm a Software Engineer studying Computer Science at **UC San Diego**. I build full-stack AI-powered web apps and backend services, and I’m especially interested in how storage and search systems work under the hood
 
-- 🔱 **SWE Intern at SDSC**, working on storage & cloud infrastructure for NSG (collab w/ Yale & UCL)
+- 🔱 **Returning SWE Intern at SDSC**, working on storage & cloud infrastructure for NSG (collab w/ Yale & UCL)
 - 🔱 Ex-**SWE Intern at SDSC**, where I built an AI-assisted workspace for research paper analysis
 - 🧠 Former **SWE Fellow at Google V-SWEP** and **SWE Intern at NextHelper** on the founding team
 - 🎓 B.S. in Computer Science, Minor in Mathematics at **UC San Diego** (Expected 2027)
