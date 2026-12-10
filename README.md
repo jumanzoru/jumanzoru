@@ -5,8 +5,8 @@ Software Engineer and B.S./M.S. Computer Science student at **UC San Diego**. I 
 - 🔱 **Returning SWE Intern at SDSC**, working on storage & cloud infra for NSG (collaboration w/ Yale & UCL)
 - 🔱 Previously a **SWE Intern at SDSC**, where I built an AI-assisted workspace for research paper analysis
 - 🧠 Former **SWE Fellow at Google V-SWEP** and **SWE Intern at NextHelper** on the founding team
-- 🎓 M.S. in Computer Science, Specialization in Artificial Intelligence at UC San Diego (Expected 2028)
-- 🎓 B.S. in Computer Science, Minor in Mathematics at UC San Diego (Expected 2027)
+- 🎓 M.S. in Computer Science, Specialization in Artificial Intelligence @ UCSD (Expected 2028)
+- 🎓 B.S. in Computer Science, Minor in Mathematics @ UCSD (Expected 2027)
 - My recent internship work lives in private GitHub and GitLab repos. Happy to talk about it!
 
 ---
