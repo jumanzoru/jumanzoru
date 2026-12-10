@@ -1,6 +1,6 @@
 # Hi, I'm Jeff 👋
 
-I'm a Software Engineer completing my B.S./M.S. in Computer Science at **UC San Diego**. I build AI-powered web apps and backend services, and I’m interested in how engineers find performance bottlenecks and design systems that stay reliable under heavy traffic
+Software Engineer and B.S./M.S. Computer Science student at **UC San Diego**. I build AI-powered web apps and backend services, and I’m interested in how engineers find performance bottlenecks and design systems that stay reliable under heavy traffic
 
 - 🔱 **Returning SWE Intern at SDSC**, working on storage & cloud infra for NSG (Collab w/ Yale & UCL)
 - 🔱 Previously a **SWE Intern at SDSC**, where I built an AI-assisted workspace for research paper analysis
