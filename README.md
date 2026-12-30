@@ -22,7 +22,3 @@ i'm a b.s./m.s. computer science student @ **[uc san diego](https://ucsd.edu)**,
 - **cred:** digital intake & case management platform for a san diego nonprofit
 - **formula fun:** educational k-12 mathematics racing game
 - **muir council platform:** student government resource platform serving 4,300+ students
-
-**tech i work with:**
-
-[![my skills](https://skillicons.dev/icons?i=py,go,java,c,cpp,js,ts,react,nextjs,nodejs,express,fastapi,flask,postgres,mysql,mongodb,supabase,docker,git,githubactions&perline=10)](https://skillicons.dev)
