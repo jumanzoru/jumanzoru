@@ -1,8 +1,6 @@
-# hey, i'm jeff 👋
+## hey, i'm jeff 👋
 
-i'm a b.s./m.s. computer science student @ **[uc san diego](https://ucsd.edu)**, specializing in ai with a minor in mathematics.
-
-i enjoy building software that makes a meaningful impact, with interests in performance, scalability, ai, and how engineering decisions shape the user experience.
+i'm a b.s./m.s. computer science student @ **[uc san diego](https://ucsd.edu)**, specializing in ai with a minor in mathematics. i enjoy building impactful software, with interests in performance, scalability, ai, and how engineering shapes the user experience.
 
 **where i've worked:**
 - 🌊 returning swe intern @ **[sdsc](https://www.sdsc.edu/)** [cloud & storage infrastructure]
@@ -15,9 +13,7 @@ i enjoy building software that makes a meaningful impact, with interests in perf
 - 🪴 ai engineering fellow @ **[codepath × anthropic](https://www.codepath.org/news/anthropic-partners-with-codepath)** [open-source capstone, honors]
 
 **outside of work:**
-- 🌱 developer @ triton software engineering & cse society
-- 🌱 webmaster & board member @ sacnas & muir college council
-- 🌱 mentor to first-gen cse students @ ucsd
+- 🌱 at ucsd, i've been a developer @ triton software engineering & cse society, webmaster & board member @ sacnas & muir college council, and first-gen cse mentor
 - 🌱 volunteered with ecological research @ santa rosa island research station
 
 **some things i've built:**
